@@ -1,0 +1,23 @@
+Necu gledati app.py, drawheart.py jer su to copy-pasted vjezbe gdje smo pogledali kako radi matplotlib i numpy. Samo cu se fokusirati na vjezbe koje si ti licno radio dok ucis python.
+
+1) exercise.py: 
+  1.1) Preimenuj u chessboard.py ili sahovskatabla.py trudi se da koristis korisna imena za zadatke.
+  1.2) Tesko je procitati kod - dodaj komentare ili stavi znacajna(korisna) imena varijabli kao u chess_board.py
+  1.3) Ispis koda je potpuno tacan - odlicno 
+
+2) exercise2.py:
+  2.1) Isto kao 1.1) i 1.2)
+  2.2) Kod radi ispravno - odlicno
+  2.3) Dodatno pokusaj:
+      2.3.1) Bez for i while petlji
+      2.3.2) Primjenom samo jedne for petlje
+      <---- Rjesenje za 2.3.1/2 se nalazi u fajlu pola_piramide.py ---->
+
+3) exercise3.py:
+  3.1) Isto kao 1.1) i 1.2)
+  3.2) Kod NE radi ispravno - (ovde smo se dogovorili da pogledas piramide koje sam ja napravio sa i bez if)
+  3.3) Izvjestaj za moj kod:
+      3.3.1) Kako radi kod?
+      3.3.2) Mozes li dodati komentare kako bi kod bio pregledniji(ovaj task je vezan za zadacu iz teme "Komentari kako, zasto, gdje i gdje ne trebaju?")
+
+Uzivaj u ucenju i srecno!
